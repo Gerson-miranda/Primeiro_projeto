@@ -24,7 +24,10 @@ public class Wellcome {
         return "Seja bem vindo dev!";
     }
 
-
+@GetMapping("/pessoal" )
+    public String pessoal(){
+        return "Seja bem vindo Gerson Miranda!";
+    }
 
 
 }
